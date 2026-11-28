@@ -1,0 +1,16 @@
+{
+    "weights_path": "C:\\Users\\giova\\Downloads\\PragaSoja\\runs\\yolo26n_soybean\\weights\\best.pt",
+    "exported_fp16_path": "C:\\Users\\giova\\Downloads\\PragaSoja\\runs\\yolo26n_soybean\\weights\\best.onnx",
+    "device": "cpu",
+    "metrics_test_set": {
+        "precision": 0.7355,
+        "recall": 0.7107,
+        "f1_score": 0.7229,
+        "mAP50": 0.756,
+        "mAP50_95": 0.4357
+    },
+    "performance_ms_per_image": {
+        "pytorch_fp32_ms": 47.75,
+        "exported_fp16_ms": 33.99
+    }
+}
